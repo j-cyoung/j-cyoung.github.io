@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chenyang Jiang is a PhD student at Harbin Institute of Technology, Shenzhen, working on dataset distillation and data-centric robot learning.">
+  <title>Chenyang Jiang</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main class="page" id="main" tabindex="-1">
+    <section class="profile" aria-labelledby="name">
+      <header class="intro">
+        <div class="intro-text">
+          <h1 id="name">Chenyang Jiang <span lang="zh-CN">蒋晨阳</span></h1>
+          <ul class="links" aria-label="Contact and profiles">
+            <li><a href="mailto:23B936035@stu.hit.edu.cn">Email</a></li>
+            <li><a href="https://github.com/j-cyoung">GitHub</a></li>
+            <li><a href="https://scholar.google.com/citations?user=oQnGzr4AAAAJ">Google Scholar</a></li>
+          </ul>
+          <p class="affiliation">PhD student at Harbin Institute of Technology, Shenzhen</p>
+          <p>I work with <a href="https://homepage.hit.edu.cn/sujingyong">Prof. Jingyong Su</a> on how training data shapes model behavior. My PhD research has focused on dataset distillation, including long-tailed datasets and Gaussian representations of distilled images.</p>
+          <p>I’m a research intern on the AlphaBrain Team at AI² Robotics X-Lab. I work on quality assessment and filtering for robot trajectories from multiple sources, trajectory value modeling, cross-embodiment data alignment, and post-training for vision-language-action models.</p>
+        </div>
+        <img class="profile-photo" src="assets/profile.webp" width="192" height="192" alt="Portrait of Chenyang Jiang">
+      </header>
+
+      <h2 class="experience-heading">Education &amp; Experience</h2>
+      <dl class="experience">
+        <div>
+          <dt>Jun 2026 – Present</dt>
+          <dd><strong>AI² Robotics X-Lab</strong> · AlphaBrain Team · Embodied AI Research Intern</dd>
+        </div>
+        <div>
+          <dt>Sep 2023 – Present</dt>
+          <dd><strong>Harbin Institute of Technology, Shenzhen</strong> · PhD student in Computer Science and Technology</dd>
+        </div>
+        <div>
+          <dt>Sep 2019 – Jul 2023</dt>
+          <dd><strong>Harbin Institute of Technology, Shenzhen</strong> · Bachelor's degree in Computer Science and Technology</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="major-section" id="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul class="news-list">
+        <li><time datetime="2026-11">Nov 2026</time><span><span class="news-icon" aria-hidden="true">🎉</span>Our <a href="#gsdd">Gaussian splatting paper</a> was published at ACM Multimedia 2026. The area chair recommended it for an oral presentation.</span></li>
+        <li><time datetime="2026-06">Jun 2026</time><span>I joined the AlphaBrain Team at AI² Robotics X-Lab as a research intern.</span></li>
+        <li><time datetime="2026-04">Apr 2026</time><span><span class="news-icon" aria-hidden="true">🎉</span>Our papers on <a href="#native-scale">AI-generated video detection</a> and <a href="#ptm">multimodal dataset distillation</a> were published at ICLR 2026.</span></li>
+        <li><time datetime="2025-09">Sep 2025</time><span><span class="news-icon" aria-hidden="true">🎉</span>Our paper on <a href="#adsa">soft-label bias in long-tailed dataset distillation</a> was accepted to NeurIPS 2025.</span></li>
+      </ul>
+      <details class="older-news">
+        <summary>More updates</summary>
+        <ul class="news-list">
+          <li><time datetime="2025">2025</time><span><span class="news-icon" aria-hidden="true">🏆</span>I received the National Scholarship for doctoral students.</span></li>
+          <li><time datetime="2025">2025</time><span>I mentored two KubeEdge projects through the Open Source Promotion Plan, one on <a href="https://github.com/kubeedge/ianvs/issues/201">indoor scene generation</a> and one on <a href="https://github.com/kubeedge/ianvs/issues/200">data mixtures for VLA fine-tuning</a>.</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="major-section" id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Publications</h2>
+
+      <article class="paper" id="gsdd" aria-labelledby="gsdd-title">
+        <a class="paper-figure" href="assets/gsdd.webp" aria-label="View the full Gaussian splatting figure">
+          <img src="assets/gsdd.webp" width="184" height="108" loading="lazy" alt="Gaussian ellipses and their rendered images at successive stages of distillation">
+        </a>
+        <div class="paper-text">
+          <h3 id="gsdd-title">Parameterizing Dataset Distillation via Gaussian Splatting</h3>
+          <p class="authors"><strong>Chenyang Jiang</strong>, Zhengcen Li, Hang Zhao, Tong Shao, Qiben Shan, Shaocong Wu, Jingyong Su</p>
+          <p class="venue">ACM Multimedia 2026</p>
+          <p class="paper-summary">Represents distilled images with 2D Gaussian primitives to reduce storage, and uses differentiable parallel rendering to speed up training.</p>
+          <ul class="links" aria-label="Gaussian splatting paper links">
+            <li><a href="https://github.com/j-cyoung/GSDatasetDistillation">Code</a></li>
+            <li><a href="https://arxiv.org/abs/2509.26219">arXiv</a></li>
+            <li><a href="https://doi.org/10.1145/3767308.3835510">ACM proceedings</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="paper" id="native-scale" aria-labelledby="native-scale-title">
+        <a class="paper-figure" href="assets/native-scale.webp" aria-label="View the full native-scale detection figure">
+          <img src="assets/native-scale.webp" width="184" height="108" loading="lazy" alt="The synthetic video generation pipeline and native-scale video detector">
+        </a>
+        <div class="paper-text">
+          <h3 id="native-scale-title">Preserving Forgery Artifacts: AI-Generated Video Detection at Native Scale</h3>
+          <p class="authors">Zhengcen Li, <strong>Chenyang Jiang</strong>, Hang Zhao, Shiyang Zhou, Yunyang Mo, Feng Gao, Fan Yang, Qiben Shan, Shaocong Wu, Jingyong Su</p>
+          <p class="venue">ICLR 2026</p>
+          <p class="paper-summary">Introduces the Magic Videos benchmark and detects generated videos at their original resolution and variable lengths to preserve traces that resizing or cropping can remove.</p>
+          <ul class="links" aria-label="Native-scale detection paper links">
+            <li><a href="https://github.com/mgiant/Qwen2.5ViT-AIGVDetection">Code</a></li>
+            <li><a href="https://arxiv.org/abs/2604.04634">arXiv</a></li>
+            <li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/20e45668fefa793bd9f2edf19be12c4b-Abstract-Conference.html">ICLR proceedings</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="paper" id="ptm" aria-labelledby="ptm-title">
+        <a class="paper-figure" href="assets/ptm.webp" aria-label="View the full phased teacher models figure">
+          <img src="assets/ptm.webp" width="184" height="108" loading="lazy" alt="Phased teacher models, distilled subsets, and shortcut trajectories">
+        </a>
+        <div class="paper-text">
+          <h3 id="ptm-title">Multimodal Dataset Distillation via Phased Teacher Models</h3>
+          <p class="authors">Shengbin Guo, Hang Zhao, Senqiao Yang, <strong>Chenyang Jiang</strong>, Yuhang Cheng, Xiangru Peng, Rui Shao, Zhuotao Tian</p>
+          <p class="venue">ICLR 2026</p>
+          <p class="paper-summary">Distills image-text pairs with teacher models from different training stages, then combines the distilled subsets for student training.</p>
+          <ul class="links" aria-label="Phased teacher models paper links">
+            <li><a href="https://github.com/Previsior/PTM-ST">Code</a></li>
+            <li><a href="https://arxiv.org/abs/2603.25388">arXiv</a></li>
+            <li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/3a6935d11910d6f9142b0a1e36fc6753-Abstract-Conference.html">ICLR proceedings</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="paper" id="adsa" aria-labelledby="adsa-title">
+        <a class="paper-figure" href="assets/adsa.webp" aria-label="View the full soft-label alignment figure">
+          <img src="assets/adsa.webp" width="184" height="108" loading="lazy" alt="Bias analysis and adaptive soft-label alignment for long-tailed dataset distillation">
+        </a>
+        <div class="paper-text">
+          <h3 id="adsa-title">Rectifying Soft-Label Entangled Bias in Long-Tailed Dataset Distillation</h3>
+          <p class="authors"><strong>Chenyang Jiang</strong>, Hang Zhao, Xinyu Zhang, Zhengcen Li, Qiben Shan, Shaocong Wu, Jingyong Su</p>
+          <p class="venue">NeurIPS 2025</p>
+          <p class="paper-summary">Traces soft-label bias to the distillation model and the distilled images, and introduces adaptive soft-label alignment to improve accuracy on rare classes.</p>
+          <ul class="links" aria-label="Soft-label alignment paper links">
+            <li><a href="https://github.com/j-cyoung/ADSA_DD">Code</a></li>
+            <li><a href="https://arxiv.org/abs/2511.17914">arXiv</a></li>
+            <li><a href="https://papers.nips.cc/paper_files/paper/2025/hash/c07bc8b520aa87326b015b0da6a70b48-Abstract-Conference.html">NeurIPS proceedings</a></li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>
